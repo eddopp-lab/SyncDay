@@ -1,0 +1,7 @@
+Build today's morning briefing, in English, time zone Australia/Sydney.
+1. Schedule: Granola search_meetings, from_date and to_date today, attended_only true, limit 10, max_participants 3. Use its meetings and upcoming_meetings for today. Kind "event": title the meeting title, meta its start time and place or "Online", url "" unless a https://calendar.google.com/ link is given.
+2. Email: Gmail search_threads, query "in:inbox newer_than:1d -category:promotions -category:social", pageSize 20, view THREAD_VIEW_SUMMARY. Pick at most 4 the person should read or act on today (people, work, bills, deadlines, security); skip newsletters and ads. Kind "mail": title the subject, meta "sender · what it wants", url the thread's viewUrl with "authuser=<address>" changed to "authuser=0".
+3. Reminders: Todoist find-tasks-by-date, startDate "today", limit 10. Kind "task": title the task, meta "Due today" or "Overdue since <d Mon>" plus " · pN", url "https://app.todoist.com/app/task/<id>".
+Titles under 50 characters (shorten, keeping their own words), meta under 25. Order: events by time, mails, tasks due today, overdue tasks last.
+4. headline: the one thing to know today, under 40 characters (a deadline, the first meeting, a bill). If nothing: "A clear day ahead."
+5. meetings, emails, tasks: counts of the items kept of each kind. With nothing, items is [].

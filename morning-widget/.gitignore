@@ -1,0 +1,9 @@
+# Generated files and personal data (mail subjects, task names) stay out of git
+data.json
+preview.json
+index.html
+*.svg
+kept/
+start.js
+replies.json
+review.json
